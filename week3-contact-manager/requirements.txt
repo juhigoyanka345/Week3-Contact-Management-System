@@ -1,0 +1,6 @@
+No external libraries required.
+Uses only Python built-in modules:
+- json
+- re
+- csv
+- datetime
